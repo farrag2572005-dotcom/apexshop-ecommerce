@@ -1,0 +1,24 @@
+{
+  "name": "mean-ecommerce-sprint01",
+  "version": "1.0.0",
+  "description": "Full-Stack MEAN E-Commerce Application with MVC Architecture (Sprint 01)",
+  "scripts": {
+    "start": "node backend/server.js",
+    "build": "cd backend && npm install",
+    "start:backend": "cd backend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "seed": "cd backend && npm run seed",
+    "start:frontend": "cd frontend && npm start",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "mean",
+    "angular",
+    "node",
+    "express",
+    "mongodb",
+    "mvc"
+  ],
+  "author": "",
+  "license": "ISC"
+}

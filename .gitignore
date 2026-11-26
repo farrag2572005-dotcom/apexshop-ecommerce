@@ -1,0 +1,15 @@
+node_modules/
+.env
+mingit/
+mingit.zip
+cloudflared.exe
+tunnel.log
+start-app.ps1
+mailpit/
+mongod_data/
+backend/data/
+*.log
+.DS_Store
+.vscode/
+.idea/
+.angular/
