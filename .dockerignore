@@ -1,0 +1,11 @@
+node_modules
+mingit
+mingit.zip
+cloudflared.exe
+tunnel.log
+start-app.ps1
+mailpit
+mongod_data
+backend/data
+.git
+.env
